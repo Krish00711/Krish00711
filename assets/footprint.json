@@ -1,9 +1,8 @@
 {
-  "E.D.G.E": {
-    "CSS": 108,
-    "HTML": 17,
-    "JavaScript": 18745,
-    "Python": 1306
+  "E.D.G.E---Native": {
+    "JavaScript": 8832,
+    "Python": 488,
+    "TypeScript": 5856
   },
   "Gestalt": {
     "CSS": 3980,

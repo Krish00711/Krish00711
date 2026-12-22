@@ -38,10 +38,10 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/04-edge-m-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/04-edge-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/04-edge-dark.svg">
-  <img alt="E.D.G.E architecture. A React role-based dashboard calls an Express API with MongoDB. The API calls a Flask ML service that fans out to an ensemble risk model, an anomaly detector, a time-series forecaster and an engagement model." src="assets/04-edge-light.svg" width="100%">
+  <img alt="E.D.G.E architecture. An Expo React Native app with student, mentor and admin screens calls an Express API with MongoDB. The API calls a Flask service that scores 24 signals with a RandomForest and XGBoost ensemble and returns a low, moderate or high burnout risk with probabilities." src="assets/04-edge-light.svg" width="100%">
 </picture>
 
-**[E.D.G.E](https://github.com/Krish00711/E.D.G.E)** (Early Detection & Guidance Engine) is a student wellbeing platform: role-based dashboards over a risk-prediction service. It is a prototype; the model service trains on synthetic data, so it demonstrates the system design rather than predictive accuracy.
+**[E.D.G.E](https://github.com/Krish00711/E.D.G.E---Native)** (Early Detection & Guidance Engine) is a mobile student-wellbeing app with student, mentor and admin roles, backed by an Express API and an ML service that predicts burnout risk from 24 signals. The model scores 89.2% on a held-out split of a public Kaggle dataset; about half of its input features are derived from other columns, so this is a system-design demonstration, not a validated clinical or institutional tool. A [web version](https://github.com/Krish00711/E.D.G.E) also exists.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/05-gestalt-m-dark.svg">
@@ -75,7 +75,7 @@
 - **Verity:** upload, chunk (Markdown headers, then 700 characters with 100 overlap), embed with `mistral-embed`, store in Chroma and a BM25 index. Query: dense top 12 and BM25 top 12, reciprocal rank fusion (k=60), top 5 chunks, `open-mistral-nemo`, then a cited answer or an escalation ticket.
 - **MemAge:** extraction, controller, tiered store (STM 20, MTM 100, LTM unbounded), two-stage retrieval. The controller scores importance, temporal validity, contradiction and storage pressure, then applies ordered rules to return ADD, UPDATE, DELETE or NOOP.
 - **The Covers:** React client, Express API (30 routes, JWT, rate limiting) over MongoDB, a Flask ML service (XGBoost match model, gradient boosting score model, cosine player similarity, weighted XI optimizer), CricAPI live scores, and a Groq `llama-3.3-70b` analyst.
-- **E.D.G.E:** React and Vite dashboards, Express API (187 handlers, JWT, roles), MongoDB (29 models), Flask service with ensemble, anomaly, forecasting and engagement models.
+- **E.D.G.E:** Expo React Native app (23 screens, 3 roles), Express API (202 handlers, JWT, roles, sockets), MongoDB (29 models), Flask `/predict` service running a RandomForest + XGBoost soft-voting ensemble over 24 features.
 - **GestALT:** React and TypeScript app, 27 routes, deterministic perception engine, rule-based mentor, XP and badge system, progress in localStorage.
 
 </details>
