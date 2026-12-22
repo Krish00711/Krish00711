@@ -15,7 +15,11 @@ I enjoy building intelligent applications and exploring how software, AI and eng
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/build-learn-grow.svg" width="85%" alt="Build · Learn · Grow" />
+  <img
+    src="https://raw.githubusercontent.com/Krish00711/Krish00711/main/assets/build-learn-grow.svg"
+    width="85%"
+    alt="Build · Learn · Grow"
+  />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
