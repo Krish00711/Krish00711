@@ -1,8 +1,6 @@
  <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="Retro pixel-art student coding at night" />
-
-# Hi, I'm Krish.
+<img src="assets/hero.svg" width="100%" alt="Krish — personal hero graphic" />
 
 ### Computer Science & Engineering Student @ VIT Chennai
 
@@ -10,10 +8,14 @@
 
 I enjoy building intelligent applications and exploring how software, AI and engineering come together to solve real-world problems.
 
-<img src="assets/hero.svg" width="75%" alt="Krish's personal engineering visual" />
-
 [LinkedIn](https://www.linkedin.com/in/krish-sharma-a4272b238/) · [Email](mailto:krishnasharmabcgp9@gmail.com) · [GitHub](https://github.com/Krish00711)
 
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+<img src="assets/build-learn-grow.svg" width="85%" alt="Build · Learn · Grow" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
