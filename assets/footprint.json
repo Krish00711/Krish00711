@@ -1,0 +1,32 @@
+{
+  "E.D.G.E": {
+    "CSS": 108,
+    "HTML": 17,
+    "JavaScript": 18745,
+    "Python": 1306
+  },
+  "Gestalt": {
+    "CSS": 3980,
+    "HTML": 1910,
+    "JavaScript": 10159,
+    "TypeScript": 8999
+  },
+  "memage": {
+    "HTML": 1235,
+    "Python": 16589
+  },
+  "the-covers": {
+    "CSS": 193,
+    "HTML": 17,
+    "JavaScript": 12036,
+    "Python": 257,
+    "Shell": 40
+  },
+  "verity-knows-support": {
+    "CSS": 140,
+    "JavaScript": 39,
+    "Python": 2088,
+    "SQL": 305,
+    "TypeScript": 4216
+  }
+}
